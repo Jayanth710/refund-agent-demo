@@ -9,4 +9,4 @@ def requires_supervisor_approval(amount_usd: float) -> bool:
     Intentional Phase 0 bug: this should eventually be 50.0.
     """
 
-    return amount_usd > 1000.0
+    return amount_usd > 50.0
